@@ -1,0 +1,27 @@
+Fonte:youtube
+Link:https://www.youtube.com/watch?v=WJQUxQgU_0w&t=10s
+Assunto: Aprender passo a passo como criar um sistema de Login e Logout em PHP usando PDO para conexão com o banco de dados e sessões para gerenciar a autenticação dos usuários.
+
+
+Objetivo do estudo:
+O que preciso entender bem: como funciona um sistema de login e logout quando um usuário loga ou desloga e tem acesso a área desejada, aprender como funciona por baixos dos panos esse processo, utilizando variáveis super globais com sessões, post, formulários, pdo e etc. 
+
+Lógica (em passos):
+1.Usuário acessa a página de login
+2.Usuário digita nome e senha
+3.Sistema verifica se o usuário existe
+- se não existir → erro "usuário não existe"
+4.Se existir, sistema verifica a senha
+  - se senha incorreta → erro "senha incorreta"
+5. Se nome e senha corretos
+   - cria sessão do usuário
+   - redireciona para área restrita
+6. Área restrita mostra:
+   - mensagem de boas-vindas
+   - nome do usuário
+   - botão logout
+7. Se clicar em logout
+   - sistema encerra a sessão
+   - redireciona para login
+
+Status:fazendo
